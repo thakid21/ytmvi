@@ -1,0 +1,8 @@
+target/
+dist/
+vise/
+soloist/
+local.json
+installed.json
+backup/
+__pycache__/
